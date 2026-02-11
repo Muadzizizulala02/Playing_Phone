@@ -1,0 +1,24 @@
+# YOLOv26 Dataset Configuration
+# Phone and Heads Detection
+
+# Dataset paths (relative to this file or absolute)
+path: ../reorganized_dataset  # Root directory of dataset
+train: train/images  # Path to training images (relative to 'path')
+val: val/images      # Path to validation images (relative to 'path')
+test: test/images    # Path to test images (relative to 'path')
+
+# Classes
+names:
+  0: phone
+  1: heads
+
+# Number of classes
+nc: 2
+
+# Dataset info (optional but recommended)
+# Total images: ~22,874
+# Phone instances: ~10,013 (25.5%)
+# Heads instances: ~29,279 (74.5%)
+# Train: 18,800 images
+# Val: 1,730 images  
+# Test: 2,349 images

@@ -376,7 +376,7 @@ class YOLODatasetValidator:
             plt.tight_layout()
             
             # Save figure
-            output_path = f'/home/claude/validation_{split}_samples.png'
+            output_path = f'validation_{split}_samples.png'
             plt.savefig(output_path, dpi=150, bbox_inches='tight')
             print(f"   ✅ Saved visualization: {output_path}")
             plt.close()
